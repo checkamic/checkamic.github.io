@@ -1,0 +1,24 @@
+{
+  "model": "CHECKAMIC ATTR-CM diagnostic prediction model",
+  "type": "logistic regression, recalibrated by uniform shrinkage (s = 0.759) with re-estimated intercept",
+  "outcome": "transthyretin amyloid cardiomyopathy (ATTR-CM)",
+  "intercept": -18.3148,
+  "coefficients": {
+    "age_years": 0.1282,
+    "ivsd_mm": 0.3475,
+    "normotension": 1.0621,
+    "bilateral_cts": 1.217,
+    "low_qrs_voltage": 1.6474
+  },
+  "binary_coding": "1 = yes, 0 = no",
+  "probability": "p = 1 / (1 + exp(-LP))",
+  "derivation_prevalence": 0.216,
+  "reference_patient": {
+    "age_years": 86,
+    "ivsd_mm": 14.1,
+    "normotension": 0,
+    "bilateral_cts": 0,
+    "low_qrs_voltage": 0
+  },
+  "source": "Pérez-Nieva A, et al. The CHECKAMIC study. 2026 (Table 2)."
+}

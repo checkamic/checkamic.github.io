@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, together with the CHECKAMIC article (see preferred-citation)."
+type: software
+title: "CHECKAMIC ATTR-CM Risk Calculator"
+version: "1.0.0"
+date-released: "2026-12-10"
+license: CC-BY-NC-4.0
+url: "https://checkamic.github.io/"
+repository-code: "https://github.com/checkamic/checkamic.github.io"
+# doi: "10.5281/zenodo.XXXXXXX"   # completar tras la publicación en Zenodo
+abstract: >-
+  Web calculator implementing the CHECKAMIC logistic prediction model, which estimates,
+  for academic and research purposes, the probability of transthyretin amyloid
+  cardiomyopathy (ATTR-CM) in older patients with heart failure from age, interventricular
+  septal thickness, normotension, bilateral carpal tunnel syndrome and low QRS voltage.
+  All computations run locally in the browser; no data are stored or transmitted.
+keywords:
+  - transthyretin amyloid cardiomyopathy
+  - ATTR-CM
+  - heart failure
+  - clinical prediction model
+  - risk calculator
+authors:
+  - family-names: "Llàcer"
+    given-names: "Pau"
+    affiliation: "Hospital Universitario Ramón y Cajal – IRYCIS"
+  - family-names: "Pérez-Nieva"
+    given-names: "Alberto"
+    affiliation: "Hospital Universitario Ramón y Cajal – IRYCIS"
+  - family-names: "Fabregate Fuente"
+    given-names: "Martín"
+    orcid: "https://orcid.org/0000-0002-7378-4868"
+    affiliation: "Hospital Universitario Ramón y Cajal – IRYCIS"
+preferred-citation:
+  type: article
+  title: "Development and validation of a prediction model for transthyretin cardiac amyloidosis diagnosis in older patients with heart failure: the CHECKAMIC model"
+  year: 2026
+  # journal: ""   # pendiente
+  # doi: ""       # pendiente
+  authors:
+    - {family-names: "Pérez-Nieva", given-names: "A"}
+    - {family-names: "Fabregate", given-names: "M"}
+    - {family-names: "Salamanca-Bautista", given-names: "P"}
+    - {family-names: "Camafort", given-names: "M"}
+    - {family-names: "García-Melero", given-names: "M"}
+    - {family-names: "Ruiz-Hueso", given-names: "R"}
+    - {family-names: "Suárez", given-names: "A"}
+    - {family-names: "Pérez", given-names: "C"}
+    - {family-names: "Bravo-Candela", given-names: "I"}
+    - {family-names: "Aldea", given-names: "A"}
+    - {family-names: "Fernández", given-names: "C"}
+    - {family-names: "Orduña", given-names: "MDP"}
+    - {family-names: "Aramburu-Bodas", given-names: "O"}
+    - {family-names: "Manzano", given-names: "L"}
+    - {family-names: "Llàcer", given-names: "P"}
