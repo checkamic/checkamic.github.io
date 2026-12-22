@@ -2,11 +2,15 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below, together with the CHECKAMIC article (see preferred-citation)."
 type: software
 title: "CHECKAMIC ATTR-CM Risk Calculator"
-version: "1.0.0"
-date-released: "2026-12-10"
-license: CC-BY-NC-4.0
+version: "1.0.1"
+date-released: "2026-12-22"
+license: CC-BY-NC-ND-4.0
 url: "https://checkamic.github.io/"
 repository-code: "https://github.com/checkamic/checkamic.github.io"
+identifiers:
+  - type: url
+    value: "https://www.safecreative.org/work/2612177969615-checkamic-calculadora-web-para-la-estimacion-de-la-probabilidad-de-amiloidosis-cardiaca-por-transtiretina-attr-cm-en-pacientes-de-edad-avanzada-con-insuficiencia-cardiaca"
+    description: "Safe Creative Intellectual Property Registry, work code 2612177969615 (2026-12-17)"
 # doi: "10.5281/zenodo.XXXXXXX"   # completar tras la publicación en Zenodo
 abstract: >-
   Web calculator implementing the CHECKAMIC logistic prediction model, which estimates,

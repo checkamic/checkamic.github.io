@@ -1,0 +1,40 @@
+{
+  "title": "CHECKAMIC ATTR-CM Risk Calculator",
+  "version": "1.0.1",
+  "publication_date": "2026-12-22",
+  "upload_type": "software",
+  "description": "<p>Web calculator implementing the CHECKAMIC logistic prediction model to estimate, for academic and research purposes, the probability of transthyretin amyloid cardiomyopathy (ATTR-CM) in older patients with heart failure. All computations run locally in the browser; no data are stored or transmitted. Not a medical device; not intended for clinical decision-making.</p>",
+  "creators": [
+    {
+      "name": "Llàcer, Pau",
+      "affiliation": "Hospital Universitario Ramón y Cajal – Instituto Ramón y Cajal de Investigación Sanitaria (IRYCIS), Madrid, Spain"
+    },
+    {
+      "name": "Pérez-Nieva, Alberto",
+      "affiliation": "Hospital Universitario Ramón y Cajal – Instituto Ramón y Cajal de Investigación Sanitaria (IRYCIS), Madrid, Spain"
+    },
+    {
+      "name": "Fabregate Fuente, Martín",
+      "affiliation": "Hospital Universitario Ramón y Cajal – Instituto Ramón y Cajal de Investigación Sanitaria (IRYCIS), Madrid, Spain",
+      "orcid": "0000-0002-7378-4868"
+    }
+  ],
+  "license": "cc-by-nc-nd-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "transthyretin amyloid cardiomyopathy",
+    "ATTR-CM",
+    "heart failure",
+    "clinical prediction model",
+    "risk calculator"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://checkamic.github.io/",
+      "relation": "isDocumentedBy",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "Registered in the Safe Creative Intellectual Property Registry, work code 2612177969615 (17 December 2026): https://www.safecreative.org/work/2612177969615-checkamic-calculadora-web-para-la-estimacion-de-la-probabilidad-de-amiloidosis-cardiaca-por-transtiretina-attr-cm-en-pacientes-de-edad-avanzada-con-insuficiencia-cardiaca. Funded by Pfizer research grants 712789949 and 545277739. Model fingerprint (SHA-256 of modelo.json): 2bc8ff4266b28468309fcb440173640204f4687e72bd826d040da28a6fd8a5d4"
+}

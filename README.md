@@ -3,7 +3,7 @@
 Web calculator that estimates, **for academic and research purposes**, the probability of transthyretin amyloid cardiomyopathy (ATTR-CM) in older patients with heart failure, using the published CHECKAMIC prediction model.
 
 - **Online:** https://checkamic.github.io/
-- **Version:** 1.0.0 · 2026-12-10
+- **Version:** 1.0.1 · 2026-12-22
 - **Developed by** the [Group of Multisystemic Diseases, IRYCIS](https://www.irycis.org/en/research/research-groups/43/multisystemic-diseases) — Heart Failure Unit (UICA), Internal Medicine, Hospital Universitario Ramón y Cajal, Madrid.
 
 > **Not a medical device.** The calculator is not CE-marked and is not intended for diagnosis, treatment or any clinical decision-making. See the Terms & Conditions on the page.
@@ -61,7 +61,7 @@ Entering these values in the calculator must reproduce the probabilities (rounde
 ## How to cite
 
 - **Article:** Pérez-Nieva A, Fabregate M, Salamanca-Bautista P, et al. Development and validation of a prediction model for transthyretin cardiac amyloidosis diagnosis in older patients with heart failure: the CHECKAMIC model. 2026. *(journal and DOI pending)*
-- **Software:** Llàcer P, Pérez-Nieva A, Fabregate M. CHECKAMIC ATTR-CM Risk Calculator, version 1.0. FIBioHRC – IRYCIS; 2026. *(Zenodo DOI pending)*
+- **Software:** Llàcer P, Pérez-Nieva A, Fabregate M. CHECKAMIC ATTR-CM Risk Calculator, version 1.0.1. FIBioHRC – IRYCIS; 2026. Safe Creative registration 2612177969615. *(Zenodo DOI pending)*
 
 Machine-readable metadata: [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json).
 
@@ -71,9 +71,11 @@ Pfizer research grants 712789949 and 545277739. The funder had no role in the de
 
 ## License
 
-© 2026 Fundación para la Investigación Biomédica del Hospital Universitario Ramón y Cajal (FIBioHRC) – IRYCIS. Intellectual property registration No. pending.
+© 2026 Fundación para la Investigación Biomédica del Hospital Universitario Ramón y Cajal (FIBioHRC) – IRYCIS.
 
-Licensed under [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](LICENSE). Commercial use requires prior written authorization from FIBioHRC – IRYCIS.
+Registered in the Safe Creative Intellectual Property Registry: work code [2612177969615](https://www.safecreative.org/work/2612177969615-checkamic-calculadora-web-para-la-estimacion-de-la-probabilidad-de-amiloidosis-cardiaca-por-transtiretina-attr-cm-en-pacientes-de-edad-avanzada-con-insuficiencia-cardiaca) (17 December 2026). The registered deposit corresponds to version 1.0.0 (SHA-256 of its `index.html`: `7843f279f2023d07c82b4d9b1d0419dd394f46465a99a09c61f651059ca00872`); version 1.0.1 only updates the registration and license notices.
+
+Licensed under [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)](LICENSE). The calculator may be used, copied and redistributed in unmodified form for non-commercial purposes, with attribution. Distribution of modified or adapted versions and any commercial use require prior written authorization from FIBioHRC – IRYCIS.
 
 ## Contact
 
