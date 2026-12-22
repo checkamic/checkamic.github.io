@@ -11,7 +11,7 @@ identifiers:
   - type: url
     value: "https://www.safecreative.org/work/2612177969615-checkamic-calculadora-web-para-la-estimacion-de-la-probabilidad-de-amiloidosis-cardiaca-por-transtiretina-attr-cm-en-pacientes-de-edad-avanzada-con-insuficiencia-cardiaca"
     description: "Safe Creative Intellectual Property Registry, work code 2612177969615 (2026-12-17)"
-# doi: "10.5281/zenodo.XXXXXXX"   # completar tras la publicación en Zenodo
+doi: "10.5281/zenodo.25528980"
 abstract: >-
   Web calculator implementing the CHECKAMIC logistic prediction model, which estimates,
   for academic and research purposes, the probability of transthyretin amyloid

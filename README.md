@@ -1,5 +1,7 @@
 # CHECKAMIC ATTR-CM Risk Calculator
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25528980.svg)](https://doi.org/10.5281/zenodo.25528980)
+
 Web calculator that estimates, **for academic and research purposes**, the probability of transthyretin amyloid cardiomyopathy (ATTR-CM) in older patients with heart failure, using the published CHECKAMIC prediction model.
 
 - **Online:** https://checkamic.github.io/
@@ -61,7 +63,7 @@ Entering these values in the calculator must reproduce the probabilities (rounde
 ## How to cite
 
 - **Article:** Pérez-Nieva A, Fabregate M, Salamanca-Bautista P, et al. Development and validation of a prediction model for transthyretin cardiac amyloidosis diagnosis in older patients with heart failure: the CHECKAMIC model. 2026. *(journal and DOI pending)*
-- **Software:** Llàcer P, Pérez-Nieva A, Fabregate M. CHECKAMIC ATTR-CM Risk Calculator, version 1.0.1. FIBioHRC – IRYCIS; 2026. Safe Creative registration 2612177969615. *(Zenodo DOI pending)*
+- **Software:** Llàcer P, Pérez-Nieva A, Fabregate M. CHECKAMIC ATTR-CM Risk Calculator, version 1.0.1. FIBioHRC – IRYCIS; 2026. Safe Creative registration 2612177969615. https://doi.org/10.5281/zenodo.25528980
 
 Machine-readable metadata: [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json).
 
